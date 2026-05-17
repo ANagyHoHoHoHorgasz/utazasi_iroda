@@ -80,3 +80,20 @@ aside p, article p {
 article h1 {
     text-transform: uppercase;
 }
+
+
+@media screen and (max-width:678px){
+    main {
+    display: grid;
+    grid-template-columns: 1fr;
+    }
+}
+
+@media screen and (max-width:422){
+    nav {
+    padding: 20px 50px 20px 50px;
+    }
+    nav a {
+    padding: 20px 50px 20px 50px;
+}
+}
